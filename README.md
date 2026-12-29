@@ -4,7 +4,15 @@
 
 <h2 align="center">Junhyeok Choi</h2>
 
-<p align="center">LLM을 활용한 기업용 AI 서비스를 개발하고 있습니다.</p>
+<p align="center">
+  <b>LLM을 활용한 기업용 AI 서비스를 개발하고 있습니다.</b>
+  <br><br>
+  이전에는 머신러닝과 딥러닝을 기초부터 공부하며 Keras와 PyTorch로 모델을 직접 구현했고,
+  <br>
+  의료 진단 · 광고 클릭 예측 · 신약 개발 · 물류 최적화 · 판매량 예측 등 5개 AI 대회에 참가해
+  <br>
+  갑상선암 진단 분류 해커톤에서 최종 1위를 했습니다.
+</p>
 
 <br>
 
