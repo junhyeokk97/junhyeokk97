@@ -1,46 +1,52 @@
-# 👋 안녕하세요, 최준혁입니다  
-AI · Machine Learning · Deep Learning을 중심으로 공부하며 코드를 정리하는 개발자입니다.
-
----
-
-## 🧰 Tech Stack
-
-<p>
-<img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-2.x-orange?logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-2.x-red?logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-ML-yellow?logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-ML-lightgrey?logo=xgboost&logoColor=white"/>
-<img src="https://img.shields.io/badge/LightGBM-ML-green?logo=leaflet&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-Data-blueviolet?logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-Analysis-brightgreen?logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-Visualization-orange?logo=python&logoColor=white"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7AB8EC&height=150&section=header" alt="header" />
 </p>
 
----
+<h2 align="center">Junhyeok Choi</h2>
 
-## 📁 대표 학습 레포지토리
+<p align="center">AI · Machine Learning · Deep Learning을 중심으로 공부하며 코드를 정리하는 개발자입니다.</p>
 
-- **python/** – 파이썬 기초 문법 연습  
-- **python_import/** – 모듈·패키지 import 연습  
-- **ml/** – 머신러닝 알고리즘 학습  
-- **keras/**, **keras2/** – Keras 기반 딥러닝  
-- **torch/** – PyTorch 기반 모델 구현  
-- **AE/** – AutoEncoder 및 표현학습  
+<br>
 
----
-
-# 🐍 Contribution Graph (Snake Animation)
-
-_아래는 자동 생성되는 기여 그래프 애니메이션입니다._
+<h4 align="center">🖥 Skill 🖥</h4>
 
 <p align="center">
-<img src="https://github.com/junhyeokk97/junhyeokk97/blob/output/github-contribution-grid-snake.svg" />
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,git,github&perline=6" alt="Python, PyTorch, TensorFlow, scikit-learn, Git, GitHub" /></a>
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
+  <br>
+  <img src="https://img.shields.io/badge/XGBoost-1A6FB5?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge" alt="LightGBM" />
+</p>
 
-## 📫 Contact  
-GitHub: https://github.com/junhyeokk97  
+<br>
+<br>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=junhyeokk97&theme=default" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=junhyeokk97&theme=default" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/junhyeokk97/junhyeokk97/output/github-contribution-grid-snake.svg" alt="contribution snake" />
+</p>
+
+<br>
+<br>
+
+<h4 align="center">😮 about Me!</h4>
+
+<p align="center">
+  <a href="https://github.com/junhyeokk97/Study"><img src="https://img.shields.io/badge/Study-7AB8EC?style=for-the-badge&logo=github&logoColor=white" alt="Study" /></a>
+  <a href="https://github.com/junhyeokk97/Competition"><img src="https://img.shields.io/badge/Competition-FF8800?style=for-the-badge&logo=github&logoColor=white" alt="Competition" /></a>
+</p>
 
 <p align="center"><b>꾸준함은 실력을 만든다.</b></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7AB8EC&height=150&section=footer" alt="footer" />
+</p>
