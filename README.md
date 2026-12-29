@@ -21,7 +21,36 @@
   <br>
   <img src="https://img.shields.io/badge/XGBoost-1A6FB5?style=for-the-badge" alt="XGBoost" />
   <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge" alt="LightGBM" />
+  <img src="https://img.shields.io/badge/CatBoost-C99700?style=for-the-badge" alt="CatBoost" />
+  <img src="https://img.shields.io/badge/Optuna-3B5BA9?style=for-the-badge" alt="Optuna" />
 </p>
+
+<br>
+<br>
+
+<h4 align="center">🏆 Competition</h4>
+
+<table align="center">
+  <tr><th>대회</th><th>내용</th><th>사용 기술</th></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Competition/tree/main/Thyroid_Cancer_Classification">🥇 갑상선암 진단 분류 해커톤<br><b>최종 1위</b></a></td><td>LightGBM · XGBoost · CatBoost 앙상블, Optuna 튜닝, OOF 기반 K-Fold 검증</td><td>LightGBM, XGBoost, CatBoost, Optuna</td></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Competition/tree/main/Toss_CTR_Prediction">토스 NEXT ML CHALLENGE<br>광고 클릭 예측(CTR)</a></td><td>대용량 Parquet 배치 로딩, CTR 피처 엔지니어링, XGBoost 기반 클릭 예측</td><td>XGBoost, PyArrow, Pandas</td></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Competition/tree/main/SMILES-Based_Drug_Activity_Prediction">제3회 AI 신약개발 경진대회<br>MAP3K5 IC50 예측</a></td><td>CAS · ChEMBL · PubChem 데이터 통합, 분자 특징 생성, Chemprop과 CatBoost 결합</td><td>RDKit, Chemprop, CatBoost, Lightning</td></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Competition/tree/main/Smart_Port_AGV_Route_Optimization">스마트 해운물류 x AI 미션 챌린지<br>항만 AGV 경로 최적화</a></td><td>2-Opt · Shaw Removal · Regret Insertion 등 Local Search와 ALNS로 경로 개선</td><td>Python, NumPy, Pandas</td></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Competition/tree/main/Future_Sales_Demographics">2025 동원 x 카이스트 AI Competition<br>제품별 판매량 예측</a></td><td>LLM으로 만든 소비자 페르소나 기반 판매량 시뮬레이션</td><td>Gemini API, Pandas, NumPy</td></tr>
+</table>
+
+<br>
+
+<h4 align="center">📚 Study</h4>
+
+<table align="center">
+  <tr><th>주제</th><th>학습 내용</th></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Study/tree/newmain/ml">Machine Learning</a></td><td>교차 검증, GridSearch · RandomSearch · HalvingGridSearch 튜닝, 모델 비교</td></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Study/tree/newmain/keras">Keras</a></td><td>회귀 · 분류 기초, EarlyStopping · Dropout, CNN 이미지 분류, LSTM 시계열, Embedding 자연어 처리</td></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Study/tree/newmain/keras2">Keras 심화</a></td><td>Optimizer · Learning Rate 조정, VGG16 등 전이학습, 활성화 함수 구현</td></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Study/tree/newmain/torch">PyTorch</a></td><td>회귀 · 이진 · 다중 분류, DataLoader, CNN, RNN · LSTM</td></tr>
+  <tr><td><a href="https://github.com/junhyeokk97/Study/tree/newmain/AE">AutoEncoder</a></td><td>기본 AE, 노이즈 제거, PCA 활용, CNN 기반 AE</td></tr>
+</table>
 
 <br>
 <br>
