@@ -60,10 +60,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=junhyeokk97&theme=default" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/junhyeokk97/junhyeokk97/output/github-contribution-grid-snake.svg" alt="contribution snake" />
-</p>
-
 <br>
 <br>
 
