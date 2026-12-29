@@ -4,17 +4,21 @@
 
 <h2 align="center">Junhyeok Choi</h2>
 
-<p align="center">AI · Machine Learning · Deep Learning을 중심으로 공부하며 코드를 정리하는 개발자입니다.</p>
+<p align="center">LLM을 활용한 기업용 AI 서비스를 개발하고 있습니다.</p>
 
 <br>
 
 <h4 align="center">🖥 Skill 🖥</h4>
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,git,github&perline=6" alt="Python, PyTorch, TensorFlow, scikit-learn, Git, GitHub" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,azure,git,pytorch,tensorflow,sklearn,github&perline=5" alt="Python, FastAPI, PostgreSQL, Docker, Azure, Git, PyTorch, TensorFlow, scikit-learn, GitHub" /></a>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge" alt="Claude API" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-5B6770?style=for-the-badge" alt="Prompt Engineering" />
+  <br>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
@@ -26,6 +30,20 @@
 </p>
 
 <br>
+<br>
+
+<h4 align="center">💼 Work</h4>
+
+<p align="center"><b>기업용 문서 작성 AI 서비스 개발</b></p>
+
+<table align="center">
+  <tr><th>분야</th><th>하는 일</th></tr>
+  <tr><td>LLM 문서 작성</td><td>요청과 첨부 자료를 바탕으로 업무 문서 초안을 만드는 파이프라인, 프롬프트 설계</td></tr>
+  <tr><td>결과 검증</td><td>생성된 문서의 수치와 근거를 원본 자료와 대조하는 로직</td></tr>
+  <tr><td>문서 파싱 · OCR</td><td>PDF · Excel · PowerPoint · 메일 등 여러 형식의 문서와 스캔 문서에서 내용 추출</td></tr>
+  <tr><td>백엔드 · 배포</td><td>FastAPI 기반 API, PostgreSQL 저장 구조, Docker와 Azure 배포</td></tr>
+</table>
+
 <br>
 
 <h4 align="center">🏆 Competition</h4>
